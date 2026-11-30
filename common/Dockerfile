@@ -1,6 +1,8 @@
 ARG NODE_VERSION=missing
 FROM node:${NODE_VERSION}-alpine
-LABEL org.opencontainers.image.authors="SuperFlyXXI <superflyxxi@yahoo.com>"
+LABEL 	org.opencontainers.image.authors="SuperFlyXXI <superflyxxi@yahoo.com>" \
+	org.opencontainers.image.source="https://github.com/superflyxxi/social-zine" \
+	org.opencontainers.image.base.name="node:${NODE_VERSION}-alpine"
 ENV NODE_ENV=production
 WORKDIR /app
 ENTRYPOINT ["npm"]

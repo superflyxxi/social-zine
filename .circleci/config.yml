@@ -177,6 +177,7 @@ jobs:
             --cache-to type=inline 
             --build-arg COMMON_IMAGE=${COMMON_IMAGE} 
             --build-arg NODE_VERSION=<< pipeline.parameters.node-version >>
+            --label "org.opencontainers.image.version=${CIRCLE_SHA1}"
       - run:
           name: Save docker image
           command: |
