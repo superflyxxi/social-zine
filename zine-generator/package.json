@@ -17,7 +17,7 @@
     "lodash": "4"
   },
   "devDependencies": {
-    "c8": "7",
+    "c8": "12",
     "chai": "6",
     "chai-almost": "1",
     "chai-http": "5",
