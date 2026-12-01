@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "c8": "7",
-    "chai": "4",
+    "chai": "6",
     "chai-almost": "1",
     "chai-http": "4",
     "mocha": "9",
